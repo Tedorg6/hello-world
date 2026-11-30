@@ -1,0 +1,59 @@
+[Script Info]
+PlayResX: 1080
+PlayResY: 1920
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Cap,Be Vietnam Pro,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,9,4,5,60,60,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:00.69,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}IN THIS TOWN,
+Dialogue: 0,0:00:00.69,0:00:01.48,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}EVERYONE GETS A
+Dialogue: 0,0:00:01.48,0:00:02.43,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}SUPERPOWER ON THEIR
+Dialogue: 0,0:00:02.43,0:00:03.46,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}TENTH BIRTHDAY.
+Dialogue: 0,0:00:03.46,0:00:04.18,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}MY BEST FRIEND
+Dialogue: 0,0:00:04.18,0:00:04.86,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}MAX GOT SUPER
+Dialogue: 0,0:00:04.86,0:00:05.49,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}SPEED.
+Dialogue: 0,0:00:05.49,0:00:06.05,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}THE GIRL NEXT
+Dialogue: 0,0:00:06.05,0:00:06.32,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}DOOR,
+Dialogue: 0,0:00:06.32,0:00:06.60,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}LILY,
+Dialogue: 0,0:00:06.60,0:00:07.23,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}CAN FLY.
+Dialogue: 0,0:00:07.23,0:00:08.13,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}TODAY WAS FINALLY
+Dialogue: 0,0:00:08.13,0:00:08.81,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}MY BIRTHDAY.
+Dialogue: 0,0:00:08.81,0:00:09.40,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}I BLEW OUT
+Dialogue: 0,0:00:09.40,0:00:10.16,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}THE CANDLES…
+Dialogue: 0,0:00:10.16,0:00:11.50,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}AND NOTHING HAPPENED.
+Dialogue: 0,0:00:11.50,0:00:11.98,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}AT SCHOOL,
+Dialogue: 0,0:00:11.98,0:00:12.73,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}EVERYONE LAUGHED.
+Dialogue: 0,0:00:12.73,0:00:13.36,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}THEY CALLED ME
+Dialogue: 0,0:00:13.36,0:00:14.28,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}POWERLESS PETE.
+Dialogue: 0,0:00:14.28,0:00:14.74,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}BUT THEN,
+Dialogue: 0,0:00:14.74,0:00:15.43,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}THE POWER PLANT
+Dialogue: 0,0:00:15.43,0:00:16.14,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}EXPLODED,
+Dialogue: 0,0:00:16.14,0:00:17.04,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}AND EVERY SUPERPOWER
+Dialogue: 0,0:00:17.04,0:00:17.62,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}IN TOWN JUST
+Dialogue: 0,0:00:17.62,0:00:18.50,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}SWITCHED OFF.
+Dialogue: 0,0:00:18.50,0:00:19.33,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}MAX COULDN'T RUN.
+Dialogue: 0,0:00:19.33,0:00:20.00,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}LILY FELL OUT
+Dialogue: 0,0:00:20.00,0:00:20.59,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}OF THE SKY.
+Dialogue: 0,0:00:20.59,0:00:21.72,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}EVERYONE PANICKED.
+Dialogue: 0,0:00:21.72,0:00:22.71,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}EVERYONE EXCEPT ME.
+Dialogue: 0,0:00:22.71,0:00:23.66,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}I'D BEEN POWERLESS
+Dialogue: 0,0:00:23.66,0:00:24.43,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}MY WHOLE LIFE,
+Dialogue: 0,0:00:24.43,0:00:24.97,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}SO I KNEW
+Dialogue: 0,0:00:24.97,0:00:25.78,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}EXACTLY WHAT TO
+Dialogue: 0,0:00:25.78,0:00:26.30,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}DO.
+Dialogue: 0,0:00:26.30,0:00:26.87,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}I RAN INTO
+Dialogue: 0,0:00:26.87,0:00:27.56,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}THE SMOKE AND
+Dialogue: 0,0:00:27.56,0:00:28.55,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}PULLED EVERYONE OUT,
+Dialogue: 0,0:00:28.55,0:00:29.40,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}ONE BY ONE.
+Dialogue: 0,0:00:29.40,0:00:29.90,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}THAT NIGHT,
+Dialogue: 0,0:00:29.90,0:00:30.49,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}THE MAYOR GAVE
+Dialogue: 0,0:00:30.49,0:00:31.23,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}ME A MEDAL.
+Dialogue: 0,0:00:31.23,0:00:31.82,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}TURNS OUT,
+Dialogue: 0,0:00:31.82,0:00:32.58,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}YOU DON'T NEED
+Dialogue: 0,0:00:32.58,0:00:33.26,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}POWERS TO BE
+Dialogue: 0,0:00:33.26,0:00:33.71,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}A HERO.
+Dialogue: 0,0:00:33.71,0:00:34.52,Cap,,0,0,0,,{\pos(540,1520)\c&H0000E5FF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}FOLLOW FOR PART
+Dialogue: 0,0:00:34.52,0:00:35.09,Cap,,0,0,0,,{\pos(540,1520)\c&H00FFFFFF&\fscx80\fscy80\t(0,90,\fscx105\fscy105)\t(90,160,\fscx100\fscy100)}TWO!
